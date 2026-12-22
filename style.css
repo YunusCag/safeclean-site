@@ -1,0 +1,53 @@
+:root{color-scheme:light dark;--bg:#F2F2F7;--card:#FFFFFF;--card2:#E9E9EE;--line:rgba(60,60,67,.18);--t1:#000;--t2:#5E5E63;--t3:#6C6C70;--green:#22C58B;--gt:#0B7F56}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1C1C1E;--card2:#2C2C2E;--line:rgba(84,84,88,.55);--t1:#FFF;--t2:#AEAEB2;--t3:#8E8E93;--gt:#2FD69A}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--t1);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--gt);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+header.top{max-width:60rem;margin:0 auto;padding:20px 20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--t1);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px;display:block}
+nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:15px}
+nav a{color:var(--t2);text-decoration:none;padding:10px 0;display:inline-block}
+nav a:hover,nav a[aria-current=page]{color:var(--t1)}
+main{max-width:60rem;margin:0 auto;padding:0 20px 64px}
+.hero{padding:56px 0 40px;display:grid;gap:28px;justify-items:start}
+.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 14px 40px rgba(14,159,110,.35)}
+h1{font-size:clamp(34px,6.4vw,56px);line-height:1.08;letter-spacing:-.025em;margin:0;font-weight:800;max-width:15ch}
+h1 em{font-style:normal;color:var(--gt)}
+.lead{font-size:clamp(18px,2.4vw,21px);color:var(--t2);margin:0;max-width:34rem}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:15px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin:8px 0 0}
+@media (min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:24px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--t2);font-size:16px}
+h2{font-size:clamp(24px,3.4vw,30px);letter-spacing:-.02em;margin:56px 0 16px}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--card);border-radius:24px;padding:18px 22px 18px 66px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:30px;height:30px;border-radius:50%;background:var(--gt);color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
+@media (prefers-color-scheme:dark){ol.steps li::before{background:#0B7F56}}
+ol.steps b{display:block}
+ol.steps span{color:var(--t2);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{background:var(--card);border-radius:999px;padding:8px 14px;font-size:15px;display:flex;align-items:center;gap:8px}
+.chips i{width:10px;height:10px;border-radius:50%;display:block}
+.plain{background:var(--card);border-radius:24px;padding:22px}
+.plain p{margin:0 0 10px;color:var(--t2)}.plain p:last-child{margin:0}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:24px 0 0;color:var(--t3);font-size:14px;display:flex;gap:8px 20px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--t2)}
+/* text pages */
+article{max-width:42rem;padding-top:40px}
+article h1{font-size:clamp(30px,5vw,40px);max-width:none}
+article .meta{color:var(--t3);font-size:15px;margin:8px 0 28px}
+article h2{font-size:21px;margin:36px 0 8px}
+article p,article li{color:var(--t2)}
+article li{margin:4px 0}
+article strong{color:var(--t1)}
+.summary{background:var(--card);border-radius:24px;padding:20px 22px;margin:0 0 8px}
+.summary p{margin:0 0 8px;color:var(--t1)}.summary p:last-child{margin:0}
+details{background:var(--card);border-radius:18px;padding:0 20px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;padding:16px 0;color:var(--t1);list-style-position:outside}
+details p{margin:0 0 16px}
