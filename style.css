@@ -26,8 +26,8 @@ h1 em{font-style:normal;color:var(--gt)}
 .card p{margin:0;color:var(--t2);font-size:16px}
 h2{font-size:clamp(24px,3.4vw,30px);letter-spacing:-.02em;margin:56px 0 16px}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
-ol.steps li{counter-increment:s;background:var(--card);border-radius:24px;padding:18px 22px 18px 66px;position:relative}
-ol.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:30px;height:30px;border-radius:50%;background:var(--gt);color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
+ol.steps li{counter-increment:s;background:var(--card);border-radius:24px;padding:18px 22px;padding-inline-start:66px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:20px;top:18px;width:30px;height:30px;border-radius:50%;background:var(--gt);color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
 @media (prefers-color-scheme:dark){ol.steps li::before{background:#0B7F56}}
 ol.steps b{display:block}
 ol.steps span{color:var(--t2);font-size:16px}
@@ -51,3 +51,9 @@ article strong{color:var(--t1)}
 details{background:var(--card);border-radius:18px;padding:0 20px;margin:10px 0}
 summary{cursor:pointer;font-weight:600;padding:16px 0;color:var(--t1);list-style-position:outside}
 details p{margin:0 0 16px}
+nav.languages{margin:24px 0 0}
+nav.languages a[aria-current]{color:var(--t1);font-weight:600}
+nav.languages+article{padding-top:16px}
+article .note{font-size:15px;margin:12px 0 0}
+article .note+.meta{margin-top:4px}
+[dir=rtl] h1,[dir=rtl] h2{letter-spacing:0;line-height:1.35}
